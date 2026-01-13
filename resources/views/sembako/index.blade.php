@@ -11,7 +11,7 @@
     <!-- Card utama -->
     <div class="card shadow-lg border-0">
         
-        <div class="card-header bg-primary text-white py-3 d-flex justify-content-between align-items-center">
+        <div class="card-header bg-success text-white py-3 d-flex justify-content-between align-items-center">
             <h4 class="mb-0">
                 <i class="bi bi-box-seam-fill"></i> Data Sembako
             </h4>
